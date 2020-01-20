@@ -1,10 +1,10 @@
-Men-U is a desktop launcher application that is designed to sit on top of windows.
+Men-U is a desktop launcher application that is designed to sit on top of windows. The launcher is controlled with any usb controller such as Xbox360 controllers.
 
 Men-U is a Nintendo Wii themed launcher because the Wii home menu did so much right.
 
 
 
-
+![](https://i.imgur.com/selV94N.png)
 
 
 
