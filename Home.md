@@ -10,3 +10,5 @@ Men-U is a Nintendo Wii themed launcher because the Wii home menu did so much ri
 
 
 I do not have the rights or own any part of Nintendo or the Wii system. I simply based the look of the menu on it.
+
+Also worth checking this page out to use wii remotes as real controllers: [https://github.com/KeyPuncher/WiinUPro](https://github.com/KeyPuncher/WiinUPro)
